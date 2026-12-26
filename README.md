@@ -22,3 +22,6 @@ Learning Git and GitHub through practical exercises.
 ## Profile Feature
 - User profile page in development
 
+## Settings Feature
+- User settings page in development
+
