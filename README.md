@@ -20,5 +20,5 @@ Learning Git and GitHub through practical exercises.
 
 - Login feature completed
 ## Profile Feature
-- User profile page in development
+-- User settings page ready on main
 
