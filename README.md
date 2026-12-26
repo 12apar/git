@@ -16,3 +16,6 @@ Learning Git and GitHub through practical exercises.
 
 \- Merge
 
+## Learning Progress
+
+Practising Git collaboration.
