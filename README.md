@@ -19,4 +19,6 @@ Learning Git and GitHub through practical exercises.
 ## Learning Progress
 
 - Login feature completed
+## Profile Feature
+- User profile page in development
 
