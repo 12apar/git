@@ -1,2 +1,18 @@
-# git
-day for git training
+\# Git Practice
+
+
+
+Learning Git and GitHub through practical exercises.
+
+
+
+\## Topics
+
+\- Commits
+
+\- Branches
+
+\- Push and Pull
+
+\- Merge
+
