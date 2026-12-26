@@ -18,5 +18,5 @@ Learning Git and GitHub through practical exercises.
 
 ## Learning Progress
 
-\- Login feature completed on main
+- Login feature completed
 
